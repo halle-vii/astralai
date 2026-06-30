@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130618977421",
+    "project_id": "tarotapp-3d331",
+    "storage_bucket": "tarotapp-3d331.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130618977421:android:edb42936e50612698fc6c4",
+        "android_client_info": {
+          "package_name": "com.example.mytarotapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhlA8w2aCfJPQw5PhW2pn2JLcGfigfrm4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
